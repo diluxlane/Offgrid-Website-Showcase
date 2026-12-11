@@ -19,17 +19,17 @@ A digital wardrobe experience adapted by Zyberlane.
 
 ## Overview
 
-OFFGRID is an interactive contemporary fashion website. A clothing rail of ten pieces
+OFFGRID is an interactive contemporary fashion concept. A clothing rail of ten pieces
 opens into a collection, a studio story and a saved "edit", with a turntable viewer for
-each garment. Product imagery and prices are illustrative; nothing can be ordered.
+each garment. Concept imagery and prices are illustrative; nothing can be ordered.
 
 ## Project Details
 
 | | |
 |---|---|
 | Project | OFFGRID |
-| Category | Fashion and digital wardrobe |
-| Type | Authorized adaptation, portfolio project |
+| Category | Fashion and digital wardrobe concept |
+| Type | Authorized adaptation, concept project |
 | Adapted by | Zyberlane |
 | Status | Live |
 | Source Code | Private |
